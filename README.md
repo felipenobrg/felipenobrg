@@ -1,24 +1,61 @@
-![Banner](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
-<div>
-  <h1 align="center">💡 Hi, there! My name is <a href="https://www.linkedin.com/in/felipenobrg/
-"><i>Felipe</i></a> 😃️</h1>
-</div>
+# Felipe Nóbrega
 
-<p align="center">I'm Fullstack. I'm focused on ReactJS, React Native, NodeJS, NextJS, TypeScript and JavaScript.</p>
+**Senior Software Engineer · Java / Spring Boot · Node.js / TypeScript · React · Applied AI**
 
-### Contacts:
- [![Linkedln](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipenobrg/) 
- [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](felipenobrega2012@gmail.com)
+Based in João Pessoa, Paraíba, Brazil. 5+ years across independent products and corporate engineering teams. I build APIs, integrations and operational SaaS, from requirements and data modeling through implementation, testing and production support.
 
-<div align="center">
-  <a href="https://github.com/felipenobrg">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=felipenobrg&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipenobrg&layout=compact&langs_count=7&theme=dark"/>
-</div>
-    <br />
+My experience includes software delivery for **Porto Seguro** at OSF Digital and **Telefônica Vivo** at Cellere, alongside client products through **Nóbrega.dev**.
 
-<h3>Language and Tools:</h3>
-<a href="https://skillicons.dev"   >
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,css,html,react,next,tailwind,nodejs,express,git,docker,figma,github,vscode,materialui,linux,postman,styledcomponents,vercel,vite,bootstrap,postgres,discord" />
-</a>
-  <p align="left"> <img src="https://komarev.com/ghpvc/?username=felipenobrg&label=visitors&color=0e75b6&style=flat" alt="felipenobrg" /> </p>
+**Open to fully remote roles and selected freelance projects with teams hiring in Brazil.**
+
+[Portfolio and case studies](https://www.felipenobrega.com.br) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/) · [Email](mailto:felipenobrega2012@gmail.com)
+
+## Selected work
+
+### Delivery CRM — applied AI connected to real operations
+
+Conversational ordering with **RAG, PostgreSQL/pgvector and 19 tools** connected to catalog, stock, customer history, cart, address, payment and order workflows. Business rules, confirmation, persisted state and idempotency support reliable execution and human handoff.
+
+As verified on **8 December 2026**, paid/finalized sales totalled **R$2.01 million across the CRM**. Of that, **R$1.76 million across 13,273 orders originated through AI**. Cancelled orders are excluded. Channel origin does not mean every order had zero human involvement.
+
+[Technical case on LinkedIn](https://www.linkedin.com/in/felipenobrg/details/featured/)
+
+### Portal Minsup — fiscal SaaS and external integrations
+
+Multi-tenant administrative workflows, fiscal-provider integrations and asynchronous processing. **NestJS, React, PostgreSQL, Prisma, Redis and BullMQ.**
+
+[Case study and demo](https://www.felipenobrega.com.br/portfolio/portal-minsup)
+
+### Recife Sorrisos — AI-assisted clinic operations
+
+Clinic workflows, access controls, communication and applied AI connected to operational data. Public demonstrations use fictitious data.
+
+[Case study and demo](https://www.felipenobrega.com.br/portfolio/recife-sorrisos)
+
+### Gigantes Construtora — inventory and finance workflows
+
+Construction operations connecting projects, inventory movements and financial controls.
+
+[Case study](https://www.felipenobrega.com.br/portfolio/gigantes-construtora)
+
+## Engineering focus
+
+- **Backend:** Java, Spring Boot, Node.js, NestJS, TypeScript, REST APIs and webhooks.
+- **Frontend:** React, Next.js, responsive interfaces and reusable components; React Native experience.
+- **Data and processing:** PostgreSQL, Prisma, Redis, BullMQ and multi-tenant access controls.
+- **Applied AI:** LLM integrations, RAG, vector retrieval, tool calling, evaluation scenarios and human handoff.
+- **Delivery:** automated tests, code review, Docker, CI/CD, production troubleshooting, Railway and Vercel.
+
+I use Claude and Codex with repository context, technical specifications, explicit acceptance criteria and review of generated changes.
+
+## Public learning and mentoring
+
+Most client systems are private. Public case studies explain the delivered work without exposing client source code or operational data.
+
+[Triagem Inteligente](https://github.com/felipenobrg/triagem-ia-saas) is a **mentoring specification project**, documenting request triage, human review, API contracts and architecture decisions. It currently contains documentation and planned work, **not a runnable application or production service**.
+
+## Vamos conversar
+
+Desenvolvo sistemas, integrações e IA aplicada para problemas operacionais reais. Busco oportunidades **100% remotas**, inclusive CLT, PJ e projetos freelance, no Brasil ou com equipes internacionais que contratem no país.
+
+[Conheça os projetos](https://www.felipenobrega.com.br/portfolio) · [Fale comigo por e-mail](mailto:felipenobrega2012@gmail.com)
