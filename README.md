@@ -1,14 +1,14 @@
 # Felipe Nóbrega
 
-**Senior Software Engineer · Java / Spring Boot · Node.js / TypeScript · React · Applied AI**
+**AI Engineer · Senior Backend & Full Stack · Python / FastAPI · Node.js / TypeScript · Java / Spring Boot**
 
-Based in João Pessoa, Paraíba, Brazil. 5+ years across independent products and corporate engineering teams. I build APIs, integrations and operational SaaS, from requirements and data modeling through implementation, testing and production support.
+Based in João Pessoa, Paraíba, Brazil. 5+ years across independent products and corporate engineering teams, including 3 years building production LLM and agent workflows. I build APIs, integrations and operational SaaS, from requirements and data modeling through implementation, testing and production support.
 
 My experience includes software delivery for **Porto Seguro** at OSF Digital and **Telefônica Vivo** at Cellere, alongside client products through **Nóbrega.dev**.
 
 **Open to fully remote roles and selected freelance projects with teams hiring in Brazil.**
 
-[Portfolio and case studies](https://www.felipenobrega.com.br) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/) · [Email](mailto:felipenobrega2012@gmail.com)
+[Professional background and case studies](https://www.felipenobrega.com.br/en#contratar) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/) · [Email](mailto:felipenobrega2012@gmail.com)
 
 ## Selected work
 
@@ -20,23 +20,29 @@ As verified on **8 December 2026**, paid/finalized sales totalled **R$2.01 milli
 
 [Technical case on LinkedIn](https://www.linkedin.com/in/felipenobrg/details/featured/)
 
+### Runnable AI workflow reference — Python / FastAPI
+
+[LLM Workflow Reliability Demo](https://github.com/felipenobrg/llm-workflow-reliability-demo) is an independent, runnable backend reference with six synthetic workflows and 26 automated tests. It makes tenant access, confirmation, durable idempotency and uncertain outcomes inspectable.
+
+It uses a scripted planner and fictional data, with no live LLM, payment or messaging calls. It complements the production case studies. Source code, architecture notes and a short walkthrough are available in the repository.
+
 ### Portal Minsup — fiscal SaaS and external integrations
 
 Multi-tenant administrative workflows, fiscal-provider integrations and asynchronous processing. **NestJS, React, PostgreSQL, Prisma, Redis and BullMQ.**
 
-[Case study and demo](https://www.felipenobrega.com.br/portfolio/portal-minsup)
+[Case study and demo](https://www.felipenobrega.com.br/en/portfolio/portal-minsup)
 
 ### Recife Sorrisos — AI-assisted clinic operations
 
 Clinic workflows, access controls, communication and applied AI connected to operational data. Public demonstrations use fictitious data.
 
-[Case study and demo](https://www.felipenobrega.com.br/portfolio/recife-sorrisos)
+[Case study and demo](https://www.felipenobrega.com.br/en/portfolio/recife-sorrisos)
 
 ### Gigantes Construtora — inventory and finance workflows
 
 Construction operations connecting projects, inventory movements and financial controls.
 
-[Case study](https://www.felipenobrega.com.br/portfolio/gigantes-construtora)
+[Case study](https://www.felipenobrega.com.br/en/portfolio/gigantes-construtora)
 
 ## Engineering focus
 
