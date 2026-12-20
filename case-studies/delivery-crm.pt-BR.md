@@ -1,6 +1,8 @@
-# Delivery CRM: IA em produção conectada a pedidos reais
+# Delivery CRM: mais de R$ 1 milhão vendido pela IA em um fluxo 100% automatizado
 
 **Felipe Nóbrega — Engenharia de Software / IA Aplicada** · [Perfil profissional](https://www.felipenobrega.com.br/felipe-nobrega) · [English](delivery-crm.md)
+
+**A IA do CRM Delivery vendeu mais de R$ 1 milhão em um fluxo de vendas 100% automatizado.** A fotografia de produção abaixo registra aproximadamente R$ 1,76 milhão em vendas pagas/finalizadas de origem IA.
 
 ## Contexto e meu papel
 
@@ -26,7 +28,7 @@ Fotografia verificada em **8 de dezembro de 2026**:
 | Vendas pagas/finalizadas de origem no canal IA | Aproximadamente R$1,76 milhão |
 | Pedidos de origem IA nessa fotografia | 13.273 |
 
-Pedidos cancelados foram excluídos. Os valores representam transações na plataforma do cliente, e não minha receita pessoal. Origem no canal IA não comprova ausência de participação humana nem mede aumento causal de vendas provocado pela IA.
+Pedidos cancelados foram excluídos. Os valores representam transações na plataforma do cliente, e não minha receita pessoal. O fluxo de vendas da IA é 100% automatizado, conforme minha confirmação em 20 de dezembro de 2026; a passagem para uma pessoa permanece disponível para exceções. Os totais acima são uma fotografia datada das transações e não uma medição de aumento causal nas vendas provocado pela IA.
 
 ## Referência pública executável
 
@@ -41,6 +43,6 @@ A referência usa dados fictícios e propostas roteirizadas, sem chamadas reais 
 3. Em que ponto as tentativas param e a revisão humana se torna necessária.
 4. Como avaliar o texto do assistente separadamente das regras determinísticas de negócio.
 
-Código do cliente e registros de clientes permanecem privados. Este case utiliza somente informações agregadas já públicas.
+Código do cliente e registros de clientes permanecem privados. Este case utiliza informações agregadas e minha confirmação sobre o fluxo de vendas automatizado.
 
 [Experiência profissional e contato](https://www.felipenobrega.com.br/felipe-nobrega) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/)

@@ -12,11 +12,11 @@ My experience includes software delivery for **Porto Seguro** at OSF Digital and
 
 ## Selected work
 
-### Delivery CRM — applied AI connected to real operations
+### Delivery CRM — over R$1 million sold by AI through a fully automated sales flow
 
 Conversational ordering with **RAG, PostgreSQL/pgvector and 19 tools** connected to catalog, stock, customer history, cart, address, payment and order workflows. Business rules, confirmation, persisted state and idempotency support reliable execution and human handoff.
 
-As verified on **8 December 2026**, paid/finalized sales totalled **R$2.01 million across the CRM**. Of that, **R$1.76 million across 13,273 orders originated through AI**. Cancelled orders are excluded. Channel origin does not mean every order had zero human involvement.
+As verified on **8 December 2026**, paid/finalized sales totalled **R$2.01 million across the CRM**. Of that, **R$1.76 million across 13,273 orders originated through AI**. Cancelled orders are excluded. The AI sales flow is **100% automated**, as confirmed by me on **20 December 2026**; human handoff remains available for exceptions.
 
 [Production engineering case](case-studies/delivery-crm.md) · [Case em português](case-studies/delivery-crm.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/details/featured/)
 

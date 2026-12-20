@@ -1,6 +1,8 @@
-# Delivery CRM: production AI connected to real ordering workflows
+# Delivery CRM: over R$1 million sold by AI through a fully automated sales flow
 
 **Felipe Nóbrega — Software Engineer / Applied AI** · [Professional profile](https://www.felipenobrega.com.br/en/felipe-nobrega) · [Português](delivery-crm.pt-BR.md)
+
+**Over R$1 million sold by AI through a 100% automated sales flow.** The production snapshot below records approximately R$1.76 million in paid/finalized AI-origin sales.
 
 ## Business context and my role
 
@@ -38,7 +40,7 @@ Snapshot verified on **8 December 2026**:
 | Paid/finalized sales from the AI-origin channel | Approximately R$1.76 million |
 | AI-origin orders in that snapshot | 13,273 |
 
-Cancelled orders are excluded. These figures describe client-platform transactions, not my personal revenue. An AI-origin order does not establish zero human involvement, and the snapshot does not measure a causal uplift from AI.
+Cancelled orders are excluded. These figures describe client-platform transactions, not my personal revenue. The AI sales flow is 100% automated, as confirmed by me on 20 December 2026; human handoff remains available for exceptions. The totals above are the dated transaction snapshot, not a measurement of causal sales uplift from AI.
 
 ## Runnable public reference
 
@@ -53,6 +55,6 @@ The reference uses fictional data and scripted proposals, with no live LLM, paym
 3. Where retries stop and human review becomes necessary.
 4. How to evaluate conversational output separately from deterministic business rules.
 
-Client source code and customer records remain private. This case includes only previously public, aggregated information.
+Client source code and customer records remain private. This case includes aggregated information and my confirmation about the automated sales flow.
 
 [Professional background and contact](https://www.felipenobrega.com.br/en/felipe-nobrega) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/)
