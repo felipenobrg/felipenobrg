@@ -8,7 +8,7 @@ My experience includes software delivery for **Porto Seguro** at OSF Digital and
 
 **Open to fully remote roles and selected freelance projects with teams hiring in Brazil.**
 
-[Professional background and case studies](https://www.felipenobrega.com.br/en#contratar) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/) · [Email](mailto:felipenobrega2012@gmail.com)
+[Professional background and case studies](https://www.felipenobrega.com.br/en/felipe-nobrega) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/) · [Email](mailto:felipenobrega2012@gmail.com)
 
 ## Selected work
 
@@ -18,7 +18,7 @@ Conversational ordering with **RAG, PostgreSQL/pgvector and 19 tools** connected
 
 As verified on **8 December 2026**, paid/finalized sales totalled **R$2.01 million across the CRM**. Of that, **R$1.76 million across 13,273 orders originated through AI**. Cancelled orders are excluded. Channel origin does not mean every order had zero human involvement.
 
-[Technical case on LinkedIn](https://www.linkedin.com/in/felipenobrg/details/featured/)
+[Production engineering case](case-studies/delivery-crm.md) · [Case em português](case-studies/delivery-crm.pt-BR.md) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/details/featured/)
 
 ### Runnable AI workflow reference — Python / FastAPI
 
