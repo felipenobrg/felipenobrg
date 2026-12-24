@@ -4,9 +4,9 @@
 
 Based in João Pessoa, Paraíba, Brazil. 5+ years across independent products and corporate engineering teams, including 3 years building production LLM and agent workflows. I build APIs, integrations and operational SaaS, from requirements and data modeling through implementation, testing and production support.
 
-My experience includes software delivery for **Porto Seguro** at OSF Digital and **Telefônica Vivo** at Cellere, alongside client products through **Nóbrega.dev**.
+My experience includes software delivery for **Porto Seguro** at OSF Digital and **Telefônica Vivo** at Cellere, and I am the founder of **Nóbrega.dev**, a software company that builds custom systems, integrations and AI agents for businesses.
 
-**Open to fully remote roles and selected freelance projects with teams hiring in Brazil.**
+**Open to fully remote roles with teams hiring in Brazil. Companies with a software or AI project can work with me through [Nóbrega.dev](https://www.felipenobrega.com.br/en).**
 
 [Professional background and case studies](https://www.felipenobrega.com.br/en/felipe-nobrega) · [LinkedIn](https://www.linkedin.com/in/felipenobrg/) · [Email](mailto:felipenobrega2012@gmail.com)
 
@@ -62,6 +62,6 @@ Most client systems are private. Public case studies explain the delivered work 
 
 ## Vamos conversar
 
-Desenvolvo sistemas, integrações e IA aplicada para problemas operacionais reais. Busco oportunidades **100% remotas**, inclusive CLT, PJ e projetos freelance, no Brasil ou com equipes internacionais que contratem no país.
+Desenvolvo sistemas, integrações e IA aplicada para problemas operacionais reais. Busco oportunidades **100% remotas**, CLT ou PJ, no Brasil ou com equipes internacionais que contratem no país. Empresas com um projeto podem contratar pela **[Nóbrega.dev](https://www.felipenobrega.com.br)**, empresa de software que fundei.
 
 [Conheça os projetos](https://www.felipenobrega.com.br/portfolio) · [Fale comigo por e-mail](mailto:felipenobrega2012@gmail.com)
